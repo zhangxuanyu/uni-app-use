@@ -1,0 +1,72 @@
+{
+  "name": "@dcloudio/vite-plugin-uni",
+  "version": "3.0.0-alpha-4080120250820001",
+  "description": "uni-app vite plugin",
+  "bin": {
+    "uni": "bin/uni.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "bin",
+    "dist"
+  ],
+  "engines": {
+    "node": "^14.18.0 || >=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcloudio/uni-app.git",
+    "directory": "packages/vite-plugin-uni"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@babel/core": "catalog:",
+    "@babel/plugin-syntax-import-meta": "^7.10.4",
+    "@babel/plugin-transform-typescript": "^7.23.3",
+    "@dcloudio/uni-cli-shared": "workspace:*",
+    "@dcloudio/uni-nvue-styler": "workspace:*",
+    "@dcloudio/uni-shared": "workspace:*",
+    "@rollup/pluginutils": "catalog:",
+    "@vitejs/plugin-legacy": "catalog:",
+    "@vitejs/plugin-vue": "catalog:",
+    "@vitejs/plugin-vue-jsx": "catalog:",
+    "@vue/compiler-core": "catalog:",
+    "@vue/compiler-dom": "catalog:",
+    "@vue/compiler-sfc": "catalog:",
+    "@vue/shared": "catalog:",
+    "cac": "6.7.9",
+    "debug": "catalog:",
+    "estree-walker": "catalog:",
+    "express": "catalog:",
+    "fast-glob": "catalog:",
+    "fs-extra": "catalog:",
+    "hash-sum": "catalog:",
+    "jsonc-parser": "catalog:",
+    "magic-string": "catalog:",
+    "picocolors": "catalog:",
+    "terser": "^5.4.0",
+    "unplugin-auto-import": "catalog:"
+  },
+  "devDependencies": {
+    "@types/debug": "catalog:",
+    "@types/estree": "catalog:",
+    "@types/express": "^4.17.12",
+    "@types/fs-extra": "catalog:",
+    "@types/sass": "catalog:",
+    "@vue/babel-plugin-jsx": "1.2.2",
+    "chokidar": "catalog:",
+    "vite": "catalog:",
+    "vue": "catalog:"
+  },
+  "peerDependencies": {
+    "vite": "catalog:"
+  },
+  "uni-app": {
+    "compilerVersion": "4.81"
+  },
+  "gitHead": "33e807d66e1fe47e2ee08ad9c59247e37b8884da"
+}

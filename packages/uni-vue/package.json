@@ -1,0 +1,23 @@
+{
+  "private": true,
+  "name": "@dcloudio/uni-vue",
+  "version": "3.0.0-alpha-4080120250820001",
+  "description": "@dcloudio/uni-vue",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcloudio/uni-app.git",
+    "directory": "packages/uni-vue"
+  },
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/dcloudio/uni-app/issues"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-mp-vue": "workspace:*",
+    "@dcloudio/uni-shared": "workspace:*"
+  }
+}

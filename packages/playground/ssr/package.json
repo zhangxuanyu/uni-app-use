@@ -1,0 +1,26 @@
+{
+  "name": "ssr",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "uni -d",
+    "build": "uni build",
+    "dev:ssr": "uni --ssr",
+    "build:ssr": "uni build --ssr"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "../../uni-app",
+    "@dcloudio/uni-components": "../../uni-components",
+    "@dcloudio/uni-h5": "../../uni-h5",
+    "vue": "catalog:",
+    "vue-router": "catalog:",
+    "vuex": "catalog:"
+  },
+  "devDependencies": {
+    "@dcloudio/vite-plugin-uni": "../../vite-plugin-uni",
+    "compression": "^1.7.4",
+    "cypress": "catalog:",
+    "serve-static": "^1.15.0",
+    "vite": "catalog:"
+  }
+}

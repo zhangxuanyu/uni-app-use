@@ -1,0 +1,51 @@
+{
+  "name": "@dcloudio/uni-app-uts",
+  "version": "3.0.0-alpha-4080120250820001",
+  "description": "uni-app-uts",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "lib"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcloudio/uni-app.git",
+    "directory": "packages/uni-app-uts"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@babel/parser": "catalog:",
+    "@babel/types": "catalog:",
+    "@dcloudio/uni-cli-shared": "workspace:*",
+    "@dcloudio/uni-console": "workspace:*",
+    "@dcloudio/uni-i18n": "workspace:*",
+    "@dcloudio/uni-nvue-styler": "workspace:*",
+    "@dcloudio/uni-shared": "workspace:*",
+    "@jridgewell/gen-mapping": "^0.3.3",
+    "@jridgewell/trace-mapping": "^0.3.19",
+    "@rollup/pluginutils": "catalog:",
+    "@vue/compiler-core": "catalog:",
+    "@vue/compiler-dom": "catalog:",
+    "@vue/compiler-sfc": "catalog:",
+    "@vue/consolidate": "catalog:",
+    "@vue/shared": "catalog:",
+    "debug": "catalog:",
+    "es-module-lexer": "catalog:",
+    "estree-walker": "catalog:",
+    "fast-glob": "catalog:",
+    "fs-extra": "catalog:",
+    "magic-string": "catalog:",
+    "picocolors": "catalog:",
+    "source-map-js": "catalog:",
+    "unimport": "catalog:"
+  },
+  "devDependencies": {
+    "@types/debug": "catalog:",
+    "@types/fs-extra": "catalog:",
+    "pug": "^3.0.2"
+  }
+}

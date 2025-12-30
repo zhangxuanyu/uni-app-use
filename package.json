@@ -1,0 +1,122 @@
+{
+  "private": true,
+  "version": "3.0.0-alpha-4080120250820001",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "all": "npm run lint && npm run format && node scripts/sync.js && npm run build && npm run test",
+    "clean": "rm -rf node_modules **/*/node_modules && pnpm install",
+    "build": "node scripts/build.js",
+    "build:h5": "node scripts/build.js uni-app uts uni-uts-v1 uni-app-uvue uni-cli-shared uni-h5 uni-i18n uni-stat uni-shared uni-h5-vite vite-plugin-uni uni-nvue-styler",
+    "build:app": "node scripts/build.js uni-app-uts uni-app-plus uni-app-vite uni-app-vue uni-app-uvue",
+    "build:app-plus": "node scripts/build.js uni-app-plus",
+    "build:mp": "node scripts/build.js uni-mp-vue uni-mp-vite uni-mp-compiler uni-mp-alipay uni-mp-baidu uni-mp-kuaishou uni-mp-lark uni-mp-qq uni-mp-toutiao uni-mp-weixin uni-mp-xhs uni-mp-jd uni-quickapp-webview uni-mp-harmony",
+    "size": "npm run build size-check",
+    "lint": "eslint 'packages/*/src/**/*.ts?(x)' packages/*/__tests__/**/*.ts",
+    "format": "prettier --write --parser typescript \"packages/**/*.ts?(x)\"",
+    "test": "tsc -p ./packages/uni-uts-v1/__tests__/tsc/tsconfig.json && tsc -p ./test-dts/tsconfig.json && node scripts/test.js && jest",
+    "test-nvue-style": "jest --testMatch \"**/uni-nvue-styler/__tests__/*.spec.ts\" --watch",
+    "test-dts": "tsc -p ./test-dts/tsconfig.json && tsc -p ./test-dts/tsconfig.build.json",
+    "preinstall": "npx only-allow pnpm",
+    "postinstall": "simple-git-hooks",
+    "e2e:ssr:dev": "cd packages/playground/ssr && npm run dev:ssr",
+    "e2e:ssr:open": "cd packages/playground/ssr && npx cypress open",
+    "e2e:ssrx:dev": "cd packages/playground/ssr-x && npm run dev:ssr",
+    "e2e:ssrx:open": "cd packages/playground/ssr-x && npx cypress open",
+    "release": "node scripts/release.js"
+  },
+  "types": "test-dts/index.d.ts",
+  "tsd": {
+    "directory": "test-dts"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm exec lint-staged --concurrent false && pnpm run test-dts",
+    "commit-msg": "node scripts/verifyCommit.js $1"
+  },
+  "lint-staged": {
+    "packages/*/src/**/*.ts?(x)": [
+      "eslint --fix",
+      "prettier --parser=typescript --write"
+    ],
+    "packages/*/__tests__/**/*.ts?(x)": [
+      "eslint --fix",
+      "prettier --parser=typescript --write"
+    ]
+  },
+  "engines": {
+    "node": ">=10.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "catalog:",
+    "@babel/generator": "catalog:",
+    "@babel/parser": "catalog:",
+    "@babel/preset-env": "^7.25.4",
+    "@dcloudio/types": "catalog:",
+    "@dcloudio/uni-api": "workspace:*",
+    "@dcloudio/uni-app": "workspace:*",
+    "@dcloudio/uni-app-x": "catalog:",
+    "@dcloudio/uni-nvue-styler": "workspace:*",
+    "@jest/types": "^29.0.3",
+    "@microsoft/api-extractor": "^7.34.5",
+    "@rollup/plugin-alias": "^4.0.2",
+    "@rollup/plugin-babel": "^6.0.3",
+    "@rollup/plugin-commonjs": "^24.0.0",
+    "@rollup/plugin-json": "^6.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.1",
+    "@rollup/plugin-replace": "^5.0.2",
+    "@rollup/plugin-strip": "^3.0.2",
+    "@rollup/plugin-terser": "^0.2.1",
+    "@types/fs-extra": "catalog:",
+    "@types/jest": "^29.2.3",
+    "@types/node": "^18.16.2",
+    "@types/react": "^18.2.67",
+    "@typescript-eslint/eslint-plugin": "^7.1.1",
+    "@typescript-eslint/parser": "^7.1.1",
+    "@vitejs/plugin-vue": "catalog:",
+    "@vitejs/plugin-vue-jsx": "catalog:",
+    "@vue/compiler-sfc": "catalog:",
+    "@vue/reactivity": "catalog:",
+    "@vue/runtime-core": "catalog:",
+    "@vue/runtime-dom": "catalog:",
+    "@vue/shared": "catalog:",
+    "core-js": "^2.6.12",
+    "cypress": "catalog:",
+    "dotenv": "^16.4.5",
+    "enquirer": "^2.3.6",
+    "eslint": "^8.57.0",
+    "eslint-plugin-import": "npm:eslint-plugin-i@^2.29.1",
+    "execa": "^5.1.1",
+    "fast-glob": "catalog:",
+    "fs-extra": "catalog:",
+    "isbinaryfile": "catalog:",
+    "jest": "^29.3.1",
+    "jsonc-parser": "catalog:",
+    "lint-staged": "^10.5.3",
+    "minimist": "^1.2.5",
+    "miniprogram-api-typings": "^3.9.1",
+    "picocolors": "catalog:",
+    "prettier": "^2.7.1",
+    "promise-polyfill": "^8.3.0",
+    "rollup": "catalog:",
+    "rollup-plugin-jscc": "^2.0.0",
+    "rollup-plugin-node-builtins": "^2.1.2",
+    "rollup-plugin-node-globals": "^1.4.0",
+    "rollup-plugin-typescript2": "0.32.0",
+    "sass": "^1.87.0",
+    "semver": "catalog:",
+    "simple-git-hooks": "^2.8.0",
+    "terser": "^5.4.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "5.4.2",
+    "vite": "catalog:",
+    "vue": "catalog:",
+    "vue-router": "catalog:",
+    "yorkie": "^2.0.0"
+  },
+  "resolutions": {
+    "@babel/plugin-transform-block-scoping": "7.19.4"
+  },
+  "packageManager": "pnpm@9.5.0",
+  "name": "uni-app-next"
+}

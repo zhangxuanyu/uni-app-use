@@ -1,0 +1,36 @@
+{
+  "name": "@dcloudio/uni-cli-utils",
+  "version": "3.0.0-alpha-4080120250820001",
+  "description": "@dcloudio/uni-cli-utils",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "lib"
+  ],
+  "engines": {
+    "node": "^14.18.0 || >=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcloudio/uni-app.git",
+    "directory": "packages/uni-cli-utils"
+  },
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/dcloudio/uni-app/issues"
+  },
+  "dependencies": {
+    "debug": "catalog:",
+    "fast-glob": "catalog:",
+    "jsonc-parser": "catalog:",
+    "minimatch": "catalog:",
+    "resolve": "catalog:",
+    "throttle-debounce": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/debug": "catalog:",
+    "@types/resolve": "catalog:",
+    "@types/throttle-debounce": "^5.0.2"
+  }
+}

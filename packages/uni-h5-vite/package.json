@@ -1,0 +1,44 @@
+{
+  "name": "@dcloudio/uni-h5-vite",
+  "version": "3.0.0-alpha-4080120250820001",
+  "description": "uni-h5-vite",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "lib"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcloudio/uni-app.git",
+    "directory": "packages/uni-h5-vite"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "Apache-2.0",
+  "gitHead": "33e807d66e1fe47e2ee08ad9c59247e37b8884da",
+  "dependencies": {
+    "@dcloudio/uni-cli-shared": "workspace:*",
+    "@dcloudio/uni-shared": "workspace:*",
+    "@rollup/pluginutils": "catalog:",
+    "@vue/compiler-dom": "catalog:",
+    "@vue/compiler-sfc": "catalog:",
+    "@vue/server-renderer": "catalog:",
+    "@vue/shared": "catalog:",
+    "debug": "catalog:",
+    "fs-extra": "catalog:",
+    "mime": "catalog:",
+    "module-alias": "catalog:"
+  },
+  "devDependencies": {
+    "@types/debug": "catalog:",
+    "@types/fs-extra": "catalog:",
+    "@types/mime": "catalog:",
+    "@types/module-alias": "catalog:",
+    "@types/resolve": "catalog:",
+    "@vue/compiler-core": "catalog:",
+    "esbuild": "catalog:",
+    "vue": "catalog:"
+  }
+}

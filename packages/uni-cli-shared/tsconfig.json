@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.node.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "outDir": "dist",
+    "paths": {
+      "types/alias": ["types/alias.d.ts"]
+    }
+  },
+  "include": [
+    "src",
+    "types/shims.d.ts",
+    "../shims-node.d.ts",
+    "../shims-uni-app.d.ts"
+  ]
+}

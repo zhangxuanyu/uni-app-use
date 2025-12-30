@@ -1,0 +1,48 @@
+{
+  "name": "@dcloudio/uni-uts-v1",
+  "version": "3.0.0-alpha-4080120250820001",
+  "description": "uni-uts-v1",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "lib"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcloudio/uni-app.git",
+    "directory": "packages/uni-uts-v1"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@babel/code-frame": "catalog:",
+    "@dcloudio/uni-app-x": "catalog:",
+    "@dcloudio/uts": "workspace:*",
+    "@rollup/pluginutils": "catalog:",
+    "@vue/shared": "catalog:",
+    "adm-zip": "catalog:",
+    "android-versions": "^1.8.1",
+    "colors": "^1.4.0",
+    "debug": "catalog:",
+    "fast-glob": "catalog:",
+    "find-cache-dir": "^3.3.2",
+    "fs-extra": "catalog:",
+    "graphlib": "^2.1.8",
+    "jsonc-parser": "catalog:",
+    "lodash": "^4.17.21",
+    "md5-file": "^5.0.0",
+    "object-hash": "^3.0.0",
+    "semver": "catalog:",
+    "source-map": "^0.7.4",
+    "source-map-js": "catalog:"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "catalog:",
+    "@types/android-versions": "^1.8.0",
+    "@types/fs-extra": "catalog:",
+    "rollup": "catalog:"
+  }
+}

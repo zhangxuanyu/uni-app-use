@@ -1,0 +1,68 @@
+[
+  {
+    "input": {
+      "src/compiler/index.ts": "dist/uni.compiler.js"
+    },
+    "output": {
+      "format": "cjs"
+    },
+    "external": [
+      "@dcloudio/uni-cloud",
+      "@dcloudio/uni-push",
+      "@dcloudio/uni-stat"
+    ]
+  },
+  {
+    "input": {
+      "src/index.ts": ["dist/uni-app.es.js", "dist/uni-app.cjs.js"]
+    },
+    "compilerOptions": {
+      "declaration": true
+    },
+    "replacements": {
+      "__X__": "false"
+    }
+  },
+  {
+    "input": {
+      "src/index.ts": ["dist-x/uni-app.es.js", "dist-x/uni-app.cjs.js"]
+    },
+    "replacements": {
+      "__X__": "true"
+    }
+  },
+  {
+    "input": {
+      "src/worker/index.ts": ["dist-x/uni-worker.web.js"]
+    },
+    "output": {
+      "format": "iife",
+      "extend": false
+    },
+    "replacements": {
+      "__X__": "true",
+      "__WEB__": "true",
+      "__MP__": "false"
+    },
+    "replaceAfterBundled": {
+      "'use strict';": "'raw js';\n    'use strict';"
+    }
+  },
+  {
+    "input": {
+      "src/worker/index.ts": ["dist-x/uni-worker.mp.js"]
+    },
+    "output": {
+      "format": "iife",
+      "extend": false
+    },
+    "replacements": {
+      "__X__": "true",
+      "__WEB__": "false",
+      "__MP__": "true"
+    },
+    "replaceAfterBundled": {
+      "'use strict';": "'raw js';\n    'use strict';"
+    }
+  }
+]

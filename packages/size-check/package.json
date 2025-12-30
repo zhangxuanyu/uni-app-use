@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "name": "@dcloudio/size-check",
+  "version": "3.0.0-alpha-4080120250820001",
+  "dependencies": {
+    "@dcloudio/uni-app": "workspace:*",
+    "@dcloudio/uni-h5": "workspace:*",
+    "vue": "catalog:",
+    "vue-i18n": "catalog:",
+    "vuex": "catalog:"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "workspace:*",
+    "@dcloudio/uni-components": "workspace:*",
+    "@dcloudio/vite-plugin-uni": "workspace:*"
+  }
+}

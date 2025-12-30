@@ -1,0 +1,52 @@
+{
+  "name": "@dcloudio/uni-app-harmony",
+  "version": "3.0.0-alpha-4080120250820001",
+  "description": "@dcloudio/uni-app-harmony",
+  "files": [
+    "dist",
+    "lib"
+  ],
+  "sideEffects": [
+    "lib/automator.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcloudio/uni-app.git",
+    "directory": "packages/uni-app-harmony"
+  },
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/dcloudio/uni-app/issues"
+  },
+  "gitHead": "33e807d66e1fe47e2ee08ad9c59247e37b8884da",
+  "uni-app": {
+    "name": "uni-app-harmony",
+    "apply": [
+      "app-harmony"
+    ],
+    "main": "dist/uni.compiler.js"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app-uts": "workspace:*",
+    "@dcloudio/uni-app-vite": "workspace:*",
+    "debug": "catalog:",
+    "fs-extra": "catalog:",
+    "licia": "catalog:",
+    "postcss-selector-parser": "catalog:"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "workspace:*",
+    "@dcloudio/uni-app-plus": "workspace:*",
+    "@dcloudio/uni-components": "workspace:*",
+    "@dcloudio/uni-i18n": "workspace:*",
+    "@dcloudio/uni-shared": "workspace:*",
+    "@types/pako": "catalog:",
+    "@types/google.maps": "catalog:",
+    "@amap/amap-jsapi-types": "catalog:",
+    "@vue/compiler-sfc": "catalog:",
+    "autoprefixer": "catalog:",
+    "pako": "catalog:",
+    "postcss": "catalog:",
+    "vue": "catalog:"
+  }
+}

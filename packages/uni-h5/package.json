@@ -1,0 +1,61 @@
+{
+  "name": "@dcloudio/uni-h5",
+  "version": "3.0.0-alpha-4080120250820001",
+  "description": "@dcloudio/uni-h5",
+  "main": "./dist/uni-h5.cjs.js",
+  "module": "./dist/uni-h5.es.js",
+  "files": [
+    "dist",
+    "dist-x",
+    "lib",
+    "style"
+  ],
+  "sideEffects": [
+    "lib/automator.js",
+    "src/x/polyfill/polyfill.ts"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcloudio/uni-app.git",
+    "directory": "packages/uni-h5"
+  },
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/dcloudio/uni-app/issues"
+  },
+  "uni-app": {
+    "name": "uni-h5",
+    "apply": [
+      "h5"
+    ],
+    "main": "dist/uni.compiler.js"
+  },
+  "dependencies": {
+    "@dcloudio/uni-h5-vite": "workspace:*",
+    "@dcloudio/uni-h5-vue": "workspace:*",
+    "@dcloudio/uni-i18n": "workspace:*",
+    "@dcloudio/uni-shared": "workspace:*",
+    "@vue/server-renderer": "catalog:",
+    "@vue/shared": "catalog:",
+    "debug": "catalog:",
+    "localstorage-polyfill": "^1.0.1",
+    "safe-area-insets": "catalog:",
+    "postcss-selector-parser": "catalog:",
+    "vue-router": "catalog:",
+    "xmlhttprequest": "^1.8.0"
+  },
+  "gitHead": "33e807d66e1fe47e2ee08ad9c59247e37b8884da",
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "workspace:*",
+    "@types/estree": "catalog:",
+    "@types/google.maps": "catalog:",
+    "@amap/amap-jsapi-types": "catalog:",
+    "acorn-loose": "^8.2.1",
+    "acorn-walk": "^8.2.0",
+    "estree-walker": "catalog:",
+    "fast-glob": "catalog:",
+    "fs-extra": "catalog:",
+    "unplugin-auto-import": "catalog:",
+    "vue": "catalog:"
+  }
+}
